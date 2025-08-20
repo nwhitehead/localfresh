@@ -1,0 +1,12 @@
+[package]
+name = "localfresh"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+rocket = "0.5.1"
+webbrowser = "1.0.5"
+
+[[bin]]
+name = "localfresh"
+path = "src/server.rs"
