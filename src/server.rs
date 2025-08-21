@@ -2,7 +2,7 @@ use rocket::fs::{FileServer, Options};
 use rocket::{launch, main, Build, Rocket};
 use webbrowser;
 
-const PORT: i32 = 1111;
+const PORT: i32 = 5700;
 
 #[rocket::main]
 async fn main() {
